@@ -1,0 +1,20 @@
+{
+  "name": "prime_sandboxes",
+  "package": "prime-sandboxes",
+  "version": "1.0.0",
+  "title": "مكتبة prime_sandboxes — مكتبة prime_sandboxes للغة APL للغة APL",
+  "description": "مكتبة prime_sandboxes للغة APL. كلمات عربية للغة APL تلف حزمة prime_sandboxes.",
+  "entry": "prime_sandboxes_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "prime-sandboxes"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "prime_sandboxes"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-prime_sandboxes"
+}
